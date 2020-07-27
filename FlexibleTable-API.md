@@ -7,12 +7,13 @@ import {FlexibleTable} from "@danilandreev/mui-table-flexible";
 ```
 You can learn more about the difference by [reading this guide](https://material-ui.com/guides/minimizing-bundle-size/).
 ## Props
-| Name              | Type    | Default | Description                                                                  |
-|-------------------|---------|---------|------------------------------------------------------------------------------|
-| columns           | node    |         | array of elements (<FlexibleTableCell />) to configure table layout.         |
-| disableAutoHeight | boolean | false   | if true , component will not recalculate container height by columns height. |
-| dense             | boolean | false   | if true, cell will have small padding.                                       |
-| children          | node    |         | children of the component.                                                   |
+| Name          | Type     | Default | Description                             |
+|---------------|----------|---------|-----------------------------------------|
+| button        | boolean  |         | if true, row will be clickable.         |
+| onClick       | function |         | callback, called on click event.        |
+| onDoubleClick | function |         | callback, called on double click event. |
+| children      | node     |         | The content of element                  |
+
 
 The __ref__ is forwarded to the root element.
 
