@@ -4,7 +4,7 @@
 ## Simple FlexibleTable
 > A simple example
 
-![MUITableFlexible example simple image](./images/mui-table-flexible-example-simple.png)
+![MUITableFlexible example simple image](https://github.com/DanilAndreev/mui-table-flexible/blob/master/media/mui-table-flexible-example-simple.png)
 ```jsx
 import React from "react";
 //MuiFlexibleTable components
@@ -65,7 +65,7 @@ export default function FlexibleTableAutomated() {
 ## Dense FlexibleTable
 > A dense table
 
-![MUITableFlexible example image 1](./images/mui-table-flexible-example-dense.png)
+![MUITableFlexible example image 1](https://github.com/DanilAndreev/mui-table-flexible/blob/master/media/mui-table-flexible-example-dense.png)
 ```jsx
 import React from "react";
 //MuiFlexibleTable components
