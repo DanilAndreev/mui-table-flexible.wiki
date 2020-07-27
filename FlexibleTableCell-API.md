@@ -39,4 +39,4 @@ You can override the style of the component thanks to one of these customization
 
 If that's not sufficient, you can check the [implementation of the component](https://github.com/DanilAndreev/mui-table-flexible/blob/master/src/lib/organizms/FlexibleTable/FlexibleTable.tsx) for more detail.
 ## Demos
-* [FlexibleTable]()
+* [FlexibleTable](/DanilAndreev/mui-table-flexible/wiki/FlexibleTable)
