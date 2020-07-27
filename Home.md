@@ -10,6 +10,6 @@ mui-table-flexible - table processor, designed to create tables with resize hand
 * Demos
   * [FlexibleTable]()
 * Component API
-  * [FlexibleTable API]()
-  * [FlexibleTableCell API]()
+  * [FlexibleTable API](./FlexibleTable-API.md)
+  * [FlexibleTableCell API](./FlexibleTableCell-API.md)
   * [FlexibleTableRow API]()
