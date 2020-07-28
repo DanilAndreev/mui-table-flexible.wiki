@@ -25,6 +25,8 @@ You can use __MuiTableFlexible__ with __Material-UI__, the world's most popular 
 More about [__Material-UI__ installation](https://material-ui.com/getting-started/installation/)
 
 ## Usage
+### Quick start
+Here's a quick example to get you started, __it's literally all you need__:
 ```jsx
 import React from "react";
 // Import MuiFlexibleTable components.
