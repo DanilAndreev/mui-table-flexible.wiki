@@ -15,7 +15,7 @@
 ![GitHub followers](https://img.shields.io/github/followers/danilandreev?label=Follow%20me&style=social)
 #### Development
 ![GitHub last commit](https://img.shields.io/github/last-commit/danilandreev/mui-table-flexible)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/danilandreev/mui-table-flexible)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/DanilAndreev/mui-table-flexible)
 ![GitHub deployments](https://img.shields.io/github/deployments/danilandreev/mui-table-flexible/publish-npm)
 
 ## Overview
