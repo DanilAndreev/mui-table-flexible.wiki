@@ -27,7 +27,7 @@ import {
 export default function FlexibleTableExample() {
     const columns = [
         <FlexibleTableCell name={'hello'}>Hello</FlexibleTableCell>,
-        ...
+        //  ...
     ];
 
     return (
@@ -36,15 +36,15 @@ export default function FlexibleTableExample() {
         >
             <FlexibleTableRow>
                 <FlexibleTableCell name={'hello'}>I've</FlexibleTableCell>
-                ...
+                 {/*...*/}
             </FlexibleTableRow>
             <FlexibleTableRow>
                 <FlexibleTableCell name={'hello'}>Because</FlexibleTableCell>
-                ...
+                 {/*...*/}
             </FlexibleTableRow>
             <FlexibleTableRow>
                 <FlexibleTableCell name={'hello'}>Left</FlexibleTableCell>
-                ...
+                 {/*...*/}
             </FlexibleTableRow>
         </FlexibleTable>
     );
