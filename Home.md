@@ -16,7 +16,6 @@
 #### Development
 ![GitHub last commit](https://img.shields.io/github/last-commit/danilandreev/mui-table-flexible)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/DanilAndreev/mui-table-flexible)
-![GitHub deployments](https://img.shields.io/github/deployments/danilandreev/mui-table-flexible/publish-npm)
 
 ## Overview
 mui-table-flexible - table processor, designed to create tables with resize handlers for big amount of data.
