@@ -4,6 +4,8 @@
 ## Import
 ```jsx
 import {FlexibleTable} from "@danilandreev/mui-table-flexible";
+//or 
+import FlexibleTable from "@danilandreev/mui-table-flexible/dist/organizms";
 ```
 You can learn more about the difference by [reading this guide](https://material-ui.com/guides/minimizing-bundle-size/).
 ## Props
