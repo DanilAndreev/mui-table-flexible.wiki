@@ -29,30 +29,24 @@ More about [__Material-UI__ installation](https://material-ui.com/getting-starte
 Here's a quick example to get you started, __it's literally all you need__:
 ```jsx
 import React from "react";
-// Import MuiFlexibleTable components.
 import {
     FlexibleTable, 
     FlexibleTableCell, 
     FlexibleTableRow
 } from "@danilandreev/mui-table-flexible";
 
-// Create your component.
+
 export default function FlexibleTableExample() {
-    // Create columns of the table.
     const columns = [
-        <FlexibleTableCell name={'hello'}>Hello</FlexibleTableCell>,
+        <FlexibleTableCell name={'hello'} key={'table-col-hello'}>Hello</FlexibleTableCell>,
         //  ...
     ];
 
-    // Return table structure from your component.
     return (
-        {/* Insert table container */}
         <FlexibleTable
             columns={columns}
         >
-            {/* Create table rows */}
             <FlexibleTableRow>
-                {/* Insert cells in row. Note, that cell names must match column names */}
                 <FlexibleTableCell name={'hello'}>I've</FlexibleTableCell>
                  {/*...*/}
             </FlexibleTableRow>
