@@ -1,5 +1,5 @@
 ## Mui Table Flexible
-* [Home]()
+* [Home](/DanilAndreev/mui-table-flexible/wiki)
 
 ### Topics
 * [Getting started](/DanilAndreev/mui-table-flexible/wiki/Getting-Started)
