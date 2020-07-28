@@ -11,6 +11,7 @@
 ![GitHub stars](https://img.shields.io/github/stars/danilandreev/mui-table-flexible?style=social)
 ![GitHub watchers](https://img.shields.io/github/watchers/danilandreev/mui-table-flexible?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/danilandreev/mui-table-flexible?style=social)
+![GitHub followers](https://img.shields.io/github/followers/danilandreev?label=Follow%20me&style=social)
 
 
 ## Overview
