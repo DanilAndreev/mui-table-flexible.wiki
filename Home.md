@@ -52,7 +52,7 @@ export default function FlexibleTableExample() {
 }
 ```
 ## Topics
-* [Getting started]()
+* [Getting started](/DanilAndreev/mui-table-flexible/wiki/Getting-Started)
 * [Example project]()
 ## Documentation
 * __Demos__
