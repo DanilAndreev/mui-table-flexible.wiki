@@ -2,6 +2,7 @@
 [![npm version](https://badge.fury.io/js/%40danilandreev%2Fmui-table-flexible.svg)](https://badge.fury.io/js/%40danilandreev%2Fmui-table-flexible)
 ![AppVeyor](https://img.shields.io/appveyor/build/danilandreev/mui-table-flexible)
 ![David](https://img.shields.io/david/danilandreev/mui-table-flexible)
+![npm (scoped)](https://img.shields.io/npm/v/@danilandreev/mui-table-flexible)
 
 ## Overview
 mui-table-flexible - table processor, designed to create tables with resize handlers for big amount of data.
