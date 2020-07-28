@@ -1,8 +1,7 @@
 # mui-table-flexible
 ## Overview
 mui-table-flexible - table processor, designed to create tables with resize handlers for big amount of data.
-> Add images
-
+![flexible table example](/DanilAndreev/mui-table-flexible/blob/master/media/mui-table-flexible-example-simple.png)
 ### Installation 
 Install MuiTableFlexible's source files via __npm__ or __yarn__.
 ```
