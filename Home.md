@@ -3,13 +3,58 @@
 mui-table-flexible - table processor, designed to create tables with resize handlers for big amount of data.
 > Add images
 
+### Installation 
+Install MuiTableFlexible's source files via __npm__ or __yarn__.
+```
+npm install @danilandreev/mui-table-flexible
+```
+or  
+```
+yarn add @danilandreev/mui-table-flexible
+```
+### Usage
+```jsx
+import React from "react";
+import {
+    FlexibleTable, 
+    FlexibleTableCell, 
+    FlexibleTableRow
+} from "@danilandreev/mui-table-flexible";
+
+
+export default function FlexibleTableExample() {
+    const columns = [
+        <FlexibleTableCell name={'hello'}>Hello</FlexibleTableCell>,
+        ...
+    ];
+
+    return (
+        <FlexibleTable
+            columns={columns}
+        >
+            <FlexibleTableRow>
+                <FlexibleTableCell name={'hello'}>I've</FlexibleTableCell>
+                ...
+            </FlexibleTableRow>
+            <FlexibleTableRow>
+                <FlexibleTableCell name={'hello'}>Because</FlexibleTableCell>
+                ...
+            </FlexibleTableRow>
+            <FlexibleTableRow>
+                <FlexibleTableCell name={'hello'}>Left</FlexibleTableCell>
+                ...
+            </FlexibleTableRow>
+        </FlexibleTable>
+    );
+}
+```
 ## Topics
 * [Getting started]()
 * [Example project]()
 ## Documentation
-* Demos
-  * [FlexibleTable]()
-* Component API
+* __Demos__
+  * [FlexibleTable](/DanilAndreev/mui-table-flexible/wiki/FlexibleTable)
+* __Component API__
   * [FlexibleTable API](/DanilAndreev/mui-table-flexible/wiki/FlexibleTable-API)
   * [FlexibleTableCell API](/DanilAndreev/mui-table-flexible/wiki/FlexibleTableCell-API)
   * [FlexibleTableRow API](/DanilAndreev/mui-table-flexible/wiki/FlexibleTableRow-API)
