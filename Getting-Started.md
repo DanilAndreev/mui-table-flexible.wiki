@@ -68,3 +68,7 @@ export default function FlexibleTableExample() {
     );
 }
 ```
+## Documentation
+You can learn more reading [documentation](/DanilAndreev/mui-table-flexible/wiki#documentation).
+## Example project
+Example project available on [this page]().
