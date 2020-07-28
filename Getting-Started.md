@@ -71,4 +71,4 @@ export default function FlexibleTableExample() {
 ## Documentation
 You can learn more reading [documentation](/DanilAndreev/mui-table-flexible/wiki#documentation).
 ## Example project
-Example project available on [this page]().
+Example project available on [this page](https://github.com/DanilAndreev/mui-table-flexible/tree/master/src/example).
