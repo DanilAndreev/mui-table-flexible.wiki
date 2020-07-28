@@ -1,4 +1,5 @@
 # mui-table-flexible
+#### General
 [![npm version](https://badge.fury.io/js/%40danilandreev%2Fmui-table-flexible.svg)](https://badge.fury.io/js/%40danilandreev%2Fmui-table-flexible)
 ![AppVeyor](https://img.shields.io/appveyor/build/danilandreev/mui-table-flexible)
 ![David](https://img.shields.io/david/danilandreev/mui-table-flexible)
