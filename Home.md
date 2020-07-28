@@ -7,6 +7,12 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/danilandreev/mui-table-flexible)
 ![GitHub package.json dependency version (prod)](https://img.shields.io/github/package-json/dependency-version/danilandreev/mui-table-flexible/@material-ui/core)
 
+#### Social
+![GitHub stars](https://img.shields.io/github/stars/danilandreev/mui-table-flexible?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/danilandreev/mui-table-flexible?style=social)
+![GitHub forks](https://img.shields.io/github/forks/danilandreev/mui-table-flexible?style=social)
+
+
 ## Overview
 mui-table-flexible - table processor, designed to create tables with resize handlers for big amount of data.
 ![flexible table example](/DanilAndreev/mui-table-flexible/blob/master/media/mui-table-flexible-example-simple.png)
